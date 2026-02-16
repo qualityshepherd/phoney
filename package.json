@@ -1,0 +1,39 @@
+{
+  "name": "phoney",
+  "version": "0.4.2",
+  "description": "A retro phone/answering machine game engine for creating your own games!",
+  "author": "brine",
+  "license": "ISC",
+  "main": "game.js",
+  "type": "module",
+  "standard": {
+    "env": [
+      "browser"
+    ]
+  },
+  "ava": {
+    "files": [
+      "test/**/*test.js"
+    ],
+    "timeout": "30s",
+    "concurrency": 4,
+    "verbose": true
+  },
+  "scripts": {
+    "start": "http-server -s -p 4242",
+    "server": "npm start",
+    "test": "npm run test:unit && start-server-and-test start http://localhost:4242 test:e2e",
+    "test:unit": "ava test/unit/",
+    "test:e2e": "ava test/e2e/",
+    "debug": "HEADLESS=false SLOMO=42 start-server-and-test server http://localhost:4242 test:e2e",
+    "kill": "lsof -ti :4242 | xargs kill -9 2>/dev/null || true",
+    "pretty": "standard --fix"
+  },
+  "devDependencies": {
+    "ava": "^6.0.0",
+    "http-server": "^14.1.1",
+    "puppeteer": "^23.0.0",
+    "start-server-and-test": "^2.0.0",
+    "standard": "^17.1.2"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PHONEY</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="phone-section">
+            <div class="display">
+                <div id="dialedNumber" class="dialed-number"></div>
+            </div>
+
+            <div class="keypad">
+                <button class="key" data-number="1"><span class="num">1</span><span class="letters">&nbsp;</span></button>
+                <button class="key" data-number="2"><span class="num">2</span><span class="letters">ABC</span></button>
+                <button class="key" data-number="3"><span class="num">3</span><span class="letters">DEF</span></button>
+                <button class="key" data-number="4"><span class="num">4</span><span class="letters">GHI</span></button>
+                <button class="key" data-number="5"><span class="num">5</span><span class="letters">JKL</span></button>
+                <button class="key" data-number="6"><span class="num">6</span><span class="letters">MNO</span></button>
+                <button class="key" data-number="7"><span class="num">7</span><span class="letters">PQRS</span></button>
+                <button class="key" data-number="8"><span class="num">8</span><span class="letters">TUV</span></button>
+                <button class="key" data-number="9"><span class="num">9</span><span class="letters">WXYZ</span></button>
+                <button class="key" data-number="*"><span class="num">*</span><span class="letters"></span></button>
+                <button class="key" data-number="0"><span class="num">0</span><span class="letters">OPER</span></button>
+                <button class="key" data-number="#" title="Game Menu (press # to open/close)"><span class="num">#</span><span class="letters"></span></button>
+            </div>
+
+            <div class="controls-row">
+                <button id="callButton">CALL</button>
+                <button id="hangupButton">HANG UP</button>
+            </div>
+        </div>
+
+        <div id="terminal" class="terminal-output"></div>
+    </div>
+
+    <audio id="messageAudio" preload="auto"></audio>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
